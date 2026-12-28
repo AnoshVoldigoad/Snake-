@@ -1,7 +1,7 @@
 {
-  "name": "Ular Ditooolak",
-  "short_name": "Ular",
-  "description": "Game ular dengan mode Tembok, Tembus, dan evolusi naga.",
+  "name": "Snake Anosh",
+  "short_name": "Snake",
+  "description": "snake dgn mode Tembok, Tembus, dan evolusi dragon.",
   "lang": "id",
   "start_url": "./index.html",
   "scope": "./",
